@@ -1,2 +1,22 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# GitHub Linguist: reflect the actual AniList Booster 2.0 stack
+# (TypeScript, Rust, CSS, HTML) by excluding legacy code and artifacts
+legacy/** linguist-vendored
+docs/** linguist-documentation
+releases/** linguist-vendored
+ejemplo[[:space:]]visual.png linguist-documentation
+
+# Explicit language classification for clarity
+src/**/*.ts linguist-detectable=true
+src/**/*.tsx linguist-detectable=true
+src-tauri/src/**/*.rs linguist-detectable=true
+src/**/*.css linguist-detectable=true
+index.html linguist-detectable=true
+
+# Treat binary release files properly
+*.exe binary
+*.png binary
+*.ico binary
+*.icns binary
