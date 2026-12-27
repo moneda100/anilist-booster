@@ -179,3 +179,12 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+# -- Node / Tauri / Rust (AniList Booster 2.0) --
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+*.log
+anilist_token.json
+token_fallback.txt
+
